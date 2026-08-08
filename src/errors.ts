@@ -16,6 +16,7 @@ export const Err = {
   invalidVersion: (detail: string) => new AgentOSError("INVALID_VERSION", detail),
   notFound: (detail: string) => new AgentOSError("NOT_FOUND", detail),
   alreadyExists: (detail: string) => new AgentOSError("ALREADY_EXISTS", detail),
+  forbidden: (detail: string) => new AgentOSError("FORBIDDEN", detail),
   agentFailed: (detail: string, cause?: unknown) =>
     new AgentOSError("AGENT_FAILED", detail, { cause }),
 } as const;
